@@ -1,0 +1,28 @@
+
+
+ul{
+  margin-top: 0%;
+  padding: 1%;
+  height: 500px;
+  height: max-content;
+    
+    background-color: aquamarine;
+}
+
+body{
+    background-color: beige;
+    text-align: center;
+    font-style:oblique;
+}
+form{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-optical-sizing: initial;
+
+
+}
+.formpage{
+    background-origin: padding-box;
+   
+border-color: aqua;
+
+}
